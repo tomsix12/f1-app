@@ -1,0 +1,16 @@
+# Gradle
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Local machine config
+local.properties
+
+# Local toolchain: JDK, Android SDK, Gradle, adb screenshots/dumps
+_tools/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
